@@ -14,7 +14,7 @@
   function heart(layer = hearts, big = false) {
     const h = document.createElement('span');
     h.className = 'heart';
-    h.textContent = ['❤️', '💖', '💗', '💕'][Math.random() * 4 | 0];
+    h.textContent = ['🥰', '😍', '💞', '💗'][Math.random() * 4 | 0];
     h.style.cssText = `left:${rand(0, 95)}vw;font-size:${rand(16, big ? 44 : 30)}px;animation-duration:${rand(5, 10) * (big ? 0.35 : 1)}s;--dx:${rand(-40, 40)}px;--r:${rand(-30, 30)}deg`;
     layer.appendChild(h);
     h.addEventListener('animationend', () => h.remove());
@@ -35,7 +35,7 @@
     go(cur + 1);
   }));
 
-  const msgs = ['Are you sure? 🥺', 'Think again… 💭', 'Pretty please? 🌹', 'Look, YES is bigger now 😄', "I'll wait forever ❤️", 'Almost there… 💗'];
+  const msgs = ['Are you sure? 🥺', 'Think again… 💭', '🥰🥰🥰🥰🥰🥰', 'Look, YES is bigger now 😄', "😍🥰😍🥰😍❤️❤️❤️💓💞💕", 'Almost there… 💗'];
   no.addEventListener('click', () => {
     if (celebrating) return;
     noCount++;
